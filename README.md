@@ -1,6 +1,7 @@
-# metal-prices-daily
+# 长江有色金属每日现货行情归档
 
-每日长江有色金属现货行情归档（铜、铝、铅、锌、锡、镍等品种现货均价、涨跌与趋势分析）。
+> 实时完整行情与历史走势查询：[有色行情通 (yousehangqing.com)](https://yousehangqing.com/?ref=gh_20261214_d2c3)
 
-- 实时行情看板与历史走势：[有色行情通 (yousehangqing.com)](https://yousehangqing.com)
-- 每日归档目录：`daily/YYYY-MM-DD.md`
+## 每日行情归档目录
+
+- [2026-12-14 2026年12月14日长江有色金属现货行情日报：锡报319,500元/吨（+9250）](daily/2026-12-14.md)
