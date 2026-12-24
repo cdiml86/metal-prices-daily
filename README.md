@@ -1,6 +1,6 @@
 # 长江有色金属每日现货行情归档
 
-> 实时完整行情与历史走势查询：[有色行情通 (yousehangqing.com)](https://yousehangqing.com/?ref=gh_20261224_8259)
+> 实时完整行情与历史走势查询：[有色行情通 (yousehangqing.com)](https://yousehangqing.com/?ref=gh_20261224_d9c9)
 
 ## 每日行情归档目录
 
